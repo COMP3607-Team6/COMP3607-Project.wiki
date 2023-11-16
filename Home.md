@@ -1,1 +1,1 @@
-Welcome to the COMP3607-Project wiki!
+Welcome to Team 6 Automated Judge System COMP3607-Project wiki!
