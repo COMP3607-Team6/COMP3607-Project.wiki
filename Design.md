@@ -45,11 +45,11 @@ Composite is a structural design pattern that lets you compose objects into tree
 
 <<Class DGM snippet and Annotated descriptions of code snippets or links to API methods, classes, fields to be added>>
 
-## Conformance to **SOLID Principles**
+# Conformance to **SOLID Principles**
 
 ***
 
-## Class Diagram
+# Class Diagram
 Link to Class Diagram Workspace: https://drive.google.com/file/d/1-O7WGF457ivF-xm20EQC6pPsxwckZlNH/view?usp=sharing
 
 <<Insert Completed Image>>
