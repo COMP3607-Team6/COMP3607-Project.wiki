@@ -47,6 +47,20 @@ Composite is a structural design pattern that lets you compose objects into tree
 
 # Conformance to **SOLID Principles**
 
+The SOLID principles are a set of five design principles in object-oriented programming intended to make software designs more understandable, flexible, and maintainable. Each principle focuses on a specific aspect of software design, and adhering to these principles helps in producing loosely coupled, modular, and scalable code.
+
+The SOLID acronym stands for:
+
+1)Single Responsibility Principle (SRP): This principle states that a class should have only one reason to change, meaning it should have only one job or responsibility. It encourages a class to encapsulate a single functionality or a single aspect of the system. This is mostly maintained throughout the codebase where the most apparent examples of this are in the TestCase dependencies where each concrete class that extends TestCase is assigned to one type of test to be used for evaluating the assignment.
+
+2)Open/Closed Principle (OCP): The Open/Closed Principle emphasizes that classes should be open for extension but closed for modification. This means that the behaviour of a class can be extended without modifying its source code, allowing for new functionality to be added without altering existing code. This Principle is maintained throughout the codebase where the more apparent examples are the snippets of code for the Strategy. Observer and Composite design Patterns.
+
+3)Liskov Substitution Principle (LSP): According to the Liskov Substitution Principle, objects of a superclass should be replaceable with objects of its subclasses without affecting the correctness of the program. In other words, derived classes should be substitutable for their base classes without altering the desirable properties of the program.
+
+4)Interface Segregation Principle (ISP): The Interface Segregation Principle suggests that clients should not be forced to depend on interfaces they do not use. It promotes creating smaller, specific interfaces rather than having one large, general-purpose interface, thus avoiding the problem of "fat" interfaces. This is most apparent in the TestCase abstract class where more specific abstract classes are used to refine Testcase to HierarchyTest, BasicTest and Behaviour Test. Abstract Classes are used over Interfaces due to method implementations being used throughout all subclasses of TestCase.
+
+5)Dependency Inversion Principle (DIP): The Dependency Inversion Principle advocates that high-level modules should not depend on low-level modules; both should depend on abstractions. Additionally, it promotes that abstractions should not depend on details but rather the other way around. Dependency Inversion is most apparent between AutomatedJudgeSystem and all Concrete Subclasses of TestCase where the abstract class TestCase acts as the abstraction between the high-Level software component (AutomatedJudgeSystem) and the lower-level Software Components (all Concrete Subclasses of TestCase) e.g. ClassBasicTest, SubClassTest, MethodValueTest etc.
+
 ***
 
 # Class Diagram
