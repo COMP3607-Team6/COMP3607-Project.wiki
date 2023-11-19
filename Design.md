@@ -1,4 +1,4 @@
-##Design Patterns Used
+# Design Patterns Used
 
 + The following design patterns were implemented in the Automated Judge System Application
   1) Strategy Design Pattern
