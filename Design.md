@@ -1,21 +1,22 @@
 # Design Patterns Used
 
-+ The following design patterns were implemented in the Automated Judge System Application
+The following design patterns were implemented in the Automated Judge System Application:
   1) Strategy Design Pattern
   2) Observer Design Pattern
   3) Composite Design Pattern
 
 
-### 1)Strategy Design Pattern
+## 1)Strategy Design Pattern
 Strategy is a behavioural design pattern that lets you define a family of algorithms, put each into a separate class, and make their objects interchangeable. The Strategy Design pattern is implemented for a subset of subclasses of the TestCase class (BasicTests) within the Automated Judge System Application. 
 
-Benefits:
+### Benefits:
 -The Strategy Design pattern's ability to swap algorithms used inside the BasicTests class is the main benefit utilized in its implementation as TestCase subclasses that possess similar class bodies but execute different behaviours are grouped together which reduces the occurence of duplicate code in the application.
 
 -The Strategy Design pattern's ability to isolate the implementation details of an algorithm from the code that uses it is also beneficial as it allows easy refactoring of BasicTest subclasses throughout the coding process.
 
 -The Strategy Design pattern maintains Open/Closed Principle which allows new BasicTests to be introduced in the future without the need of changing the context of existing code.
 
+## 2)Observer Design Pattern
 
 ***
 
