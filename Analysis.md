@@ -13,7 +13,7 @@ Use Case 1:
 * Actors: Lecturer
 * Type: Primary
 * Description:
-Lecturer enters Folder Path for folder containing zipped assignment Folders.
+Lecturer enters Folder Path for folder containing zipped assignment Folders. Each zip folder within the folder is then extracted.
 
 
 
