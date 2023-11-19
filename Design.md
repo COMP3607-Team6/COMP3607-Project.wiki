@@ -37,10 +37,10 @@ In this implementation of the Observer Design Pattern, the Observer is PDFReport
 ## 3)Composite Design Pattern
 Composite is a structural design pattern that lets you compose objects into tree structures and then work with these structures as if they were individual objects.
 
-<<TO BE COMPLETED>>
+<TO BE COMPLETED>
 
 ### Benefits:
-<<TO BE COMPLETED>>
+<TO BE COMPLETED>
 
 
 <<Class DGM snippet and Annotated descriptions of code snippets or links to API methods, classes, fields to be added>>
