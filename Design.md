@@ -21,7 +21,11 @@ Strategy is a behavioural design pattern that lets you define a family of algori
 Screenshot Showing Observer Design Pattern implementation in the UML Class Diagram.
 
 ## 2)Observer Design Pattern
+Observer is a behavioural design pattern that lets you define a subscription mechanism to notify multiple objects about any events that happen to the object they’re observing. The Observer Pattern is used for the PDF generation component of the Automated Judge System Application where the generation of the individual Student PDF and the collated Class Marks PDF are handled by Concrete Observer classes StudentReport and ClassReport respectively. In this implementation of the Observer Design Pattern, the Observer is PDFReport interface, the Subject is AutomatedJudgeSystem and a special helper object PDFManager is delegated to managing the observers which reduces the responsibility of the AutomatedJudgeSystem class. When the test Suite is processed for a Student's assignment, the AutomatedJudgeSystem notifies PDFManager which then signals the Concrete Observers listening that an update to their respective PDF's is required using. When a student's assignment results are outputted to the PDF, the StudentReport closes its PDF and generates a new PDF upon the next update while ClassReport's PDF appends to the same PDF throughout the marking process of all assignments. When the last assignment is processed, the ClassReport is notified and it closes its PDF.
 
+### Benefits:
+-The main benefit of Observer is the dynamic modification of the PDF's upon the completion of tests for a Student assignment which allows updates to the PDFs as assignments are processed by the application.
+- Open/Closed Principle is maintained with the Observer Pattern which allows easy implementation of more output formats such as (Excel Sheets) in future updates without modifying the existing code. 
 ***
 
 ## Conformance to **SOLID Principles**
