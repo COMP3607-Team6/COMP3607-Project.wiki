@@ -1,7 +1,7 @@
 # Test Cases and Suites
 This document shows the types of tests that can be executed by the Automated Judge System for testing Student Assignments along with the Constructors for each test class.
 
-1)## Naming Convention Test (testType must be equal to “name”)
+## 1)Naming Convention Test (testType must be equal to “name”)
 
 Description: This test ensures that the tested code adheres to the naming convention specified by the test suite.
 
@@ -40,7 +40,7 @@ MethodValueTest(String methodName, String className, int allocatedMarks, ArrayLi
 
 AttributeValueTest(String attributeName, String className, int allocatedMarks, Object value)     
 
-5)TypeTest 
+## 5)TypeTest 
 
 Description: This test validates if the actual type of components corresponds with the expected type.
 
@@ -52,7 +52,7 @@ expected value is the return type that the method
 AttributeTypeTest(int allocated marks, String className, String attributeName, Object expected value)
 expectedValue is the type of the attribute.
 
-6)Final Test (testType must be equal to “final”)
+## 6)Final Test (testType must be equal to “final”)
 
 Description: This test checks if the final keyword is used in a component of code.
 
@@ -63,7 +63,7 @@ MethodBasicTest(int allocatedMarks,String className, String methodName,String te
 AttributeBasicTest(int allocatedMarks,String className, String attributeName,String testType)
 
 
-7)Static Test (testType must be equal to “static”)
+## 7)Static Test (testType must be equal to “static”)
 
 Description: This test checks if the static keyword is used in a code component.
 
