@@ -39,8 +39,14 @@ In this implementation of the Observer Design Pattern, the Observer is PDFReport
 
 ### Benefits:
 -The main benefit of Observer is the dynamic modification of the PDF's upon the completion of tests for a Student assignment which allows updates to the PDFs as assignments are processed by the application.
-- Open/Closed Principle is maintained with the Observer Pattern which allows easy implementation of more output formats such as (Excel Sheets) in future updates without modifying the existing code. 
-***
+- Open/Closed Principle is maintained with the Observer Pattern which allows easy implementation of more output formats such as (Excel Sheets) in future updates without modifying the existing code.
+
+### Observer Structure
+* Observer Interface - [PDFReport](https://comp3607-team6.github.io/COMP3607-Project/com/example/PDFReport.html)
+* Subject - [AutomatedJudgeSystem](https://comp3607-team6.github.io/COMP3607-Project/com/example/AutomatedJudgeSystem.html) 
+* Helper Subject Class - [PDFManager](https://comp3607-team6.github.io/COMP3607-Project/com/example/PDFManager.html)
+* Concrete Observer 1 - [StudentReport](https://comp3607-team6.github.io/COMP3607-Project/com/example/StudentReport.html)
+* Concrete Observer 2 = [ClassReport](https://comp3607-team6.github.io/COMP3607-Project/com/example/ClassReport.html)
 
 ![image](https://github.com/COMP3607-Team6/COMP3607-Project/assets/97924722/40021077-1768-455e-bf37-9e96ae639d59)
 
