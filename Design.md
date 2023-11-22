@@ -16,6 +16,9 @@ Strategy is a behavioural design pattern that lets you define a family of algori
 
 -The Strategy Design pattern maintains Open/Closed Principle which allows new BasicTests to be introduced in the future without the need of changing the context of existing code.
 
+![image](https://github.com/COMP3607-Team6/COMP3607-Project/assets/63888868/2eb0d180-06db-4a1f-83eb-a452b85ae1f7)
+
+
 ![image](https://github.com/COMP3607-Team6/COMP3607-Project/assets/63888868/e9d0f66e-df72-40db-acdf-47373d330b18)
 
 
