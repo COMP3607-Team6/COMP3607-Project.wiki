@@ -70,7 +70,7 @@ Composite is a structural design pattern that lets you compose objects into tree
 
 
 <Class Diagram Inserted here>
-### [Link to API Documentation (Composite Pattern)](https://comp3607-team6.github.io/COMP3607-Project/com/example/ZipFileEntries/package-summary.html)
+### [PDFReport](https://comp3607-team6.github.io/COMP3607-Project/com/example/PDFReport.html)
 
 
 # Conformance to **SOLID Principles**
