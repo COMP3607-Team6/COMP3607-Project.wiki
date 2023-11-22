@@ -55,7 +55,8 @@ Composite is a structural design pattern that lets you compose objects into tree
 
 - Flexibility : This design pattern makes it easy to add new types of components such as new file type or folder 
 
-<TO BE COMPLETED>
+![image](https://github.com/COMP3607-Team6/COMP3607-Project/assets/98034572/84d03678-6603-4d43-a58a-23243f43390a)
+
 
 ### Benefits:
 <TO BE COMPLETED>
