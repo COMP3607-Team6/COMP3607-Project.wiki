@@ -2,10 +2,11 @@
 
 ***
 
+
 ## Team Members
  + Allyssa Sampath
  + Avinash Roopnarine
- + Jared Heeralal
+ + Jared Heeralal [Github Link](https://github.com/Jus-Jar)
  + Kimberly Moses
  + Malakai Frank
  + Victor Solano
