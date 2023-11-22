@@ -54,7 +54,9 @@ Composite is a structural design pattern that lets you compose objects into tree
 <TO BE COMPLETED>
 
 
-<<Class DGM snippet and Annotated descriptions of code snippets or links to API methods, classes, fields to be added>>
+<Class Diagram Inserted here>
+### [API Documentation (Composite Pattern)](https://comp3607-team6.github.io/COMP3607-Project/com/example/ZipFileEntries/package-summary.html)
+
 
 # Conformance to **SOLID Principles**
 
