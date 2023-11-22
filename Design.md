@@ -43,7 +43,8 @@ In this implementation of the Observer Design Pattern, the Observer is PDFReport
 ***
 
 ![image](https://github.com/COMP3607-Team6/COMP3607-Project/assets/97924722/40021077-1768-455e-bf37-9e96ae639d59)
-<<Class DGM snippet and Annotated descriptions of code snippets or links to API methods, classes, fields to be added>>
+
+Screenshots Showing Observer Design Pattern implementation in the UML Class Diagram.
 
 ## 3)Composite Design Pattern
 Composite is a structural design pattern that lets you compose objects into tree structures and then work with these structures as if they were individual objects. This pattern was used to read individual files and folders from a zip folder containing student assignment submissions. This allowed for the individual objects (files) and composition of objects (folders) to be treated the same when extracting and saving information. This facilitated the extraction of .java files from the student submission. Next, the student's java files could then be run against test suites and a grade given. 
