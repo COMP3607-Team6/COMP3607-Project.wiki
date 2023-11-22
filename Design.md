@@ -42,7 +42,7 @@ In this implementation of the Observer Design Pattern, the Observer is PDFReport
 - Open/Closed Principle is maintained with the Observer Pattern which allows easy implementation of more output formats such as (Excel Sheets) in future updates without modifying the existing code. 
 ***
 
-
+![image](https://github.com/COMP3607-Team6/COMP3607-Project/assets/97924722/40021077-1768-455e-bf37-9e96ae639d59)
 <<Class DGM snippet and Annotated descriptions of code snippets or links to API methods, classes, fields to be added>>
 
 ## 3)Composite Design Pattern
