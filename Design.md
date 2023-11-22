@@ -1,9 +1,9 @@
 # Design Patterns Used
 
 The following design patterns were implemented in the Automated Judge System Application:
-  1) Strategy Design Pattern
-  2) Observer Design Pattern
-  3) Composite Design Pattern
+  1) [Strategy Design Pattern](https://github.com/COMP3607-Team6/COMP3607-Project/wiki/Design#1strategy-design-pattern)
+  2) [Observer Design Pattern](https://github.com/COMP3607-Team6/COMP3607-Project/wiki/Design#2observer-design-pattern)
+  3) [Composite Design Pattern](https://github.com/COMP3607-Team6/COMP3607-Project/wiki/Design#3composite-design-pattern
 
 
 ## 1)Strategy Design Pattern
