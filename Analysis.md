@@ -6,7 +6,7 @@ An easy-to-use Graphical User Interface to enter test specifications for an assi
 2. File Handling 
 A process to extract Java files from multiple zipped student assignment submissions Folders stored in a zip Folder. Ensure error handling for invalid or corrupted files.
 
-3.Java File Evaluation
+3. Java File Evaluation
 Create a system to evaluate Java files based on assignment specifications.
 Check for adherence to naming conventions, class/method/attribute naming, types, behaviour, and expected abstraction/inheritance hierarchies.
 Define specific tests for each evaluation criteria.
