@@ -64,13 +64,15 @@ Composite is a structural design pattern that lets you compose objects into tree
 
 ![image](https://github.com/COMP3607-Team6/COMP3607-Project/assets/98034572/84d03678-6603-4d43-a58a-23243f43390a)
 
+### [PDFReport](https://comp3607-team6.github.io/COMP3607-Project/com/example/PDFReport.html)
+
 
 ### Benefits:
 <TO BE COMPLETED>
 
 
 <Class Diagram Inserted here>
-### [PDFReport](https://comp3607-team6.github.io/COMP3607-Project/com/example/PDFReport.html)
+
 
 
 # Conformance to **SOLID Principles**
