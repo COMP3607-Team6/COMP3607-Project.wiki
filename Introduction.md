@@ -14,7 +14,7 @@
 
 ## Project Scope
 
-PROJECT BOUNDARIES
+### PROJECT BOUNDARIES
 *  The system will only test assignments written in the JAVA programming language.
 *  The system will only process zipped files, and the file size should not exceed 50MB.
 *  The system will only process a maximum of 12 java class files per assignment
@@ -36,12 +36,12 @@ PROJECT BOUNDARIES
  and failed. It will also include relevant feedback. Any flags raised such as if the system
  encountered a runtime error will be mentioned.
 
-## CONCRETE SOFTWARE DELIVERABLES
+###  CONCRETE SOFTWARE DELIVERABLES
 *  Software prototype to demonstrate the functionality of the system.
 *  Github code repository link
 *  Code documentation utilizing Github project wiki pages
 
-## PROJECT CONSTRAINTS
+###  PROJECT CONSTRAINTS
 *  The system is designed for a single course, Object Oriented Programming I
 *  Classes must be in separate files, and the file must be named the same as the class name.
 * Classes not adhering to this format will be considered missing and the student will not
@@ -49,7 +49,7 @@ PROJECT BOUNDARIES
 *  The system can only process simple java projects. The system cannot process any java
  projects that utilize any build or automation tools.
 
-##  DEVELOPMENT ASSUMPTIONS
+###   DEVELOPMENT ASSUMPTIONS
 *  Assumes file size submitted will not crash the system
 *  PDF reports are readable by humans
 *  The device which uploads the assignments has enough storage to save the PDF reports
@@ -62,7 +62,7 @@ PROJECT BOUNDARIES
  handle other formats eg 7-zip
 *  It is assumed that the lecturer will download a folder of the zipped files from
  myeLearning and provide the system with the folder’s file path through the required form
-## EXPECTED OUTCOMES
+###  EXPECTED OUTCOMES
 *  The system evaluates assignments efficiently and consistently applies evaluation criteria
  and grading rubrics, reducing grading subjectivity.
 *  The system generates meaningful and transparent feedback such as test cases passed,
