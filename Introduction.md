@@ -4,7 +4,7 @@
 
 
 ## Team Members
- + Allyssa Sampath
+ + Allyssa Sampath [Github Link](https://github.com/Allyy02)
  + Avinash Roopnarine
  + Jared Heeralal [Github Link](https://github.com/Jus-Jar)
  + Kimberly Moses
