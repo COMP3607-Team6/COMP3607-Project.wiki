@@ -1,0 +1,3 @@
+# API DOCUMENTATION LINK
+
+[Team6-COMP3607 API DOCUMENTATION](https://comp3607-team6.github.io/COMP3607-Project/)
