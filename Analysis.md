@@ -4,7 +4,7 @@
 
 ## Use Cases
 The Major Use Cases of the Automated Judge System Application:
-1) Execute Assignment File Extraction
+1) Input Test Specification
 2) Execute Test Processing
 3) Generate PDF Output
 
