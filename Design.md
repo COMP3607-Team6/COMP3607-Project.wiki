@@ -46,7 +46,7 @@ In this implementation of the Observer Design Pattern, the Observer is PDFReport
 * Subject - [AutomatedJudgeSystem](https://comp3607-team6.github.io/COMP3607-Project/com/example/AutomatedJudgeSystem.html) 
 * Helper Subject Class - [PDFManager](https://comp3607-team6.github.io/COMP3607-Project/com/example/PDFManager.html)
 * Concrete Observer 1 - [StudentReport](https://comp3607-team6.github.io/COMP3607-Project/com/example/StudentReport.html)
-* Concrete Observer 2 = [ClassReport](https://comp3607-team6.github.io/COMP3607-Project/com/example/ClassReport.html)
+* Concrete Observer 2 - [ClassReport](https://comp3607-team6.github.io/COMP3607-Project/com/example/ClassReport.html)
 
 ![image](https://github.com/COMP3607-Team6/COMP3607-Project/assets/97924722/40021077-1768-455e-bf37-9e96ae639d59)
 
@@ -70,7 +70,7 @@ Composite is a structural design pattern that lets you compose objects into tree
 
 
 <Class Diagram Inserted here>
-### [API Documentation (Composite Pattern)](https://comp3607-team6.github.io/COMP3607-Project/com/example/ZipFileEntries/package-summary.html)
+### [Link to API Documentation (Composite Pattern)](https://comp3607-team6.github.io/COMP3607-Project/com/example/ZipFileEntries/package-summary.html)
 
 
 # Conformance to **SOLID Principles**
