@@ -16,6 +16,7 @@ Strategy is a behavioural design pattern that lets you define a family of algori
 
 -The Strategy Design pattern maintains Open/Closed Principle which allows new BasicTests to be introduced in the future without the need of changing the context of existing code.
 
+### Strategy Structure
 * Context - BasicTests
 * Strategy - BasicTestTypes (interface)
 * Concrete Strategies - NamingConventionBasicTestType, PublicBasicTestType, ProtectedBasicTestType, StaticBasicTestType, FinalBasicTestType,PrivateBasicTestType.
