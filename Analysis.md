@@ -29,7 +29,7 @@ The lecturer clicks on Run Tests button. Test Suite data entered by the Lecturer
 
 Use Case 3:
 * Use Case: View Submissions
-* Actors: Lecturer/Marker
+* Actors: Lecturer
 * Type: Primary
 * Description:
 The Lecturer selects the Open Folder button where they can view graded submissions / ungraded submissions (if files fail the naming convention) along with the Class PDF Report.
