@@ -21,16 +21,16 @@ Marks are assigned to test cases by the user of the application and are added to
 Implement a system to calculate an overall score for each submission based on the assignment rubric.
 Print a breakdown of marks per test for each class in the submission.
 
-6)Test Suite
+6. Test Suite
 Develop a comprehensive test suite for evaluating the system's performance.
 Include unit tests for each function/module to ensure they perform as expected.
 
-7)Scalability
+7. Scalability
 Ensure the solution is scalable to handle a large number of submissions efficiently.
 Optimize code for performance where possible to reduce processing time.
 Documentation and Comments
 
-8)Error Handling and Logging
+8. Error Handling and Logging
 Implement robust error handling mechanisms to handle unexpected scenarios gracefully.
 Include logging functionalities to record and track system activities for troubleshooting purposes.
 ***
