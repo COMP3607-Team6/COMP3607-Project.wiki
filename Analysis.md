@@ -24,7 +24,7 @@ Use Case 2:
 * Actors: Lecturer
 * Type: Primary
 * Description:
-Lecturer clicks on Run Tests button. Test Suite data entered by the Lecturer is obtained from the data fields and used to Create Tests. The extracted Unzipped Assignment is read and the Tests are executed for the Unzipped assignment.
+The lecturer clicks on Run Tests button. Test Suite data entered by the Lecturer is obtained from the data fields and used to Create Tests. The extracted Unzipped Assignment is read and the Tests are executed for the Unzipped assignment. The Student PDF Report is generated for the student Assignment File and an entry is appended to the Class PDF report. The Student PDF report is added to the original submission zipped folder. Another Student submission is extracted and this process is repeated for all student assignment documents. After all assignments are processed from the Zip file, the Class PDF report is saved and stored in the original Zip Folder containing student assignment submissions. A notification is sent to the Lecturer when the Tests are finished and the File Location is shown to the Lecturer.
 
 
 Use Case 3:
@@ -32,7 +32,7 @@ Use Case 3:
 * Actors: Lecturer/Marker
 * Type: Primary
 * Description:
-Upon the successful execution of the test for a file, Two PDFs will be updated where, a dedicated student PDF will be created for each student along with an updated entry to a collated Mark sheet. When all assignments are processed, the collated PDF is closed, and the Lecturer is prompted that the Grading process is finished.
+The Lecturer selects the Open Folder button where they can view graded submissions / ungraded submissions (if files fail the naming convention) along with the Class PDF Report.
 
 
 
