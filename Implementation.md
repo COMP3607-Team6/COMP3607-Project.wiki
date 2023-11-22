@@ -9,12 +9,16 @@ The steps listed below is a comprehensive guide on how to use the Automated Judg
 6. Select the type of Tests you wish to run.
 7. Assign marks to the respective tests for grading.
 8. Click the Run Test Button
+9. Navigate the Folder to obtain results
 ***
 
 ## Setup Requirements
 * Zip Folder containing multiple zip folders of student assignment submissions where each contains Java files for OOP 1.
+* Turn system Notifications on the computer
 * Automated Judge System program
 * Windows OS Machine (support isn't tested in any other OS)
+* Java Compiler (Maven/ JUNIT)
+
 
 
 ***
