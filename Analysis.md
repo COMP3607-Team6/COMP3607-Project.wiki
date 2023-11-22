@@ -41,7 +41,7 @@ The Major Use Cases of the Automated Judge System Application:
 2) Execute Test Processing
 3) View Submissions
 
-Use Case 1:
+### Use Case 1:
 * Use Case: Input Test Specification
 * Actors: Lecturer
 * Type: Primary
@@ -52,7 +52,7 @@ The lecturer runs AutomatedJudgeSystem.java and opens up the GUI Interface. The 
 
 
 
-Use Case 2:
+### Use Case 2:
 * Use Case: Execute Test Processing
 * Actors: Lecturer
 * Type: Primary
@@ -60,7 +60,7 @@ Use Case 2:
 The lecturer clicks on Run Tests button. Test Suite data entered by the Lecturer is obtained from the data fields and used to Create Tests. The extracted Unzipped Assignment is read and the Tests are executed for the Unzipped assignment. The Student PDF Report is generated for the student Assignment File and an entry is appended to the Class PDF report. The Student PDF report is added to the original submission zipped folder. Another Student submission is extracted and this process is repeated for all student assignment documents. After all assignments are processed from the Zip file, the Class PDF report is saved and stored in the original Zip Folder containing student assignment submissions. A notification is sent to the Lecturer when the Tests are finished and the File Location is shown to the Lecturer.
 
 
-Use Case 3:
+### Use Case 3:
 * Use Case: View Submissions
 * Actors: Lecturer
 * Type: Primary
