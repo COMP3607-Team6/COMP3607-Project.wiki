@@ -58,7 +58,7 @@ Composite is a structural design pattern that lets you compose objects into tree
 ###Composite Design Pattern Structure
 #### Component : [ZipComponent.java](https://github.com/COMP3607-Team6/COMP3607-Project/blob/main/src/main/java/com/example/ZipFileEntries/ZipComponent.java)
 #### Composite : [ZipFileComposite.java](https://github.com/COMP3607-Team6/COMP3607-Project/blob/main/src/main/java/com/example/ZipFileEntries/ZipFileComposite.java)
-#### Leaf : [https://github.com/COMP3607-Team6/COMP3607-Project/blob/main/src/main/java/com/example/ZipFileEntries/ZipEntryLeaf.java]
+#### Leaf : [ZipEntryLeaf.java](https://github.com/COMP3607-Team6/COMP3607-Project/blob/main/src/main/java/com/example/ZipFileEntries/ZipEntryLeaf.java)
 
 ### Benefits
 - Uniformity : The system was able to ignore the differences between files and folders and read a student's submission
