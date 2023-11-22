@@ -1,5 +1,38 @@
 ## Major Requirements
 
+1. GUI
+An easy-to-use Graphical User Interface to enter test specifications for an assignment.
+
+2. File Handling 
+A process to extract Java files from multiple zipped student assignment submissions Folders stored in a zip Folder. Ensure error handling for invalid or corrupted files.
+
+3.Java File Evaluation
+Create a system to evaluate Java files based on assignment specifications.
+Check for adherence to naming conventions, class/method/attribute naming, types, behaviour, and expected abstraction/inheritance hierarchies.
+Define specific tests for each evaluation criteria.
+
+4. Report Generation
+Generate a neatly formatted PDF report for each submission. Create a Class PDF which contains the results of all student submissions.
+Student PDF consists of student information, test names with a list of tests passed/failed along with descriptive feedback for failed tests.
+The Student PDF report is saved using the student ID and Name, as the student's Java files.
+
+5. Scoring and Rubric Evaluation
+Marks are assigned to test cases by the user of the application and are added to a student's total upon passing the test cases created.
+Implement a system to calculate an overall score for each submission based on the assignment rubric.
+Print a breakdown of marks per test for each class in the submission.
+
+6)Test Suite
+Develop a comprehensive test suite for evaluating the system's performance.
+Include unit tests for each function/module to ensure they perform as expected.
+
+7)Scalability
+Ensure the solution is scalable to handle a large number of submissions efficiently.
+Optimize code for performance where possible to reduce processing time.
+Documentation and Comments
+
+8)Error Handling and Logging
+Implement robust error handling mechanisms to handle unexpected scenarios gracefully.
+Include logging functionalities to record and track system activities for troubleshooting purposes.
 ***
 
 ## Use Cases
