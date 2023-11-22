@@ -55,6 +55,11 @@ Screenshots Showing Observer Design Pattern implementation in the UML Class Diag
 ## 3)Composite Design Pattern
 Composite is a structural design pattern that lets you compose objects into tree structures and then work with these structures as if they were individual objects. This pattern was used to read individual files and folders from a zip folder containing student assignment submissions. This allowed for the individual objects (files) and composition of objects (folders) to be treated the same when extracting and saving information. This facilitated the extraction of .java files from the student submission. Next, the student's java files could then be run against test suites and a grade given. 
 
+###Composite Design Pattern Structure
+#### Component : [ZipComponent.java](https://github.com/COMP3607-Team6/COMP3607-Project/blob/main/src/main/java/com/example/ZipFileEntries/ZipComponent.java)
+#### Composite : [ZipFileComposite.java](https://github.com/COMP3607-Team6/COMP3607-Project/blob/main/src/main/java/com/example/ZipFileEntries/ZipFileComposite.java)
+#### Leaf : [https://github.com/COMP3607-Team6/COMP3607-Project/blob/main/src/main/java/com/example/ZipFileEntries/ZipEntryLeaf.java]
+
 ### Benefits
 - Uniformity : The system was able to ignore the differences between files and folders and read a student's submission
 
