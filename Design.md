@@ -46,7 +46,14 @@ In this implementation of the Observer Design Pattern, the Observer is PDFReport
 <<Class DGM snippet and Annotated descriptions of code snippets or links to API methods, classes, fields to be added>>
 
 ## 3)Composite Design Pattern
-Composite is a structural design pattern that lets you compose objects into tree structures and then work with these structures as if they were individual objects.
+Composite is a structural design pattern that lets you compose objects into tree structures and then work with these structures as if they were individual objects. This pattern was used to read individual files and folders from a zip folder containing student assignment submissions. This allowed for the individual objects (files) and composition of objects (folders) to be treated the same when extracting and saving information. This facilitated the extraction of .java files from the student submission. Next, the student's java files could then be run against test suites and a grade given. 
+
+### Benefits
+- Uniformity : The system was able to ignore the differences between files and folders and read a student's submission
+
+- Simplicity : Since files and folders are treated uniformly, the client code does not need to worry about whether it is reading a file or folder
+
+- Flexibility : This design pattern makes it easy to add new types of components such as new file type or folder 
 
 <TO BE COMPLETED>
 
