@@ -30,7 +30,8 @@ Strategy is a behavioural design pattern that lets you define a family of algori
 
 Screenshots Showing Strategy Design Pattern implementation in the UML Class Diagram.
 
-<<Annotated descriptions of code snippets or links to API methods, classes, fields to be added>>
+### [Link to API Documentation (Strategy Pattern)](https://comp3607-team6.github.io/COMP3607-Project/com/example/BasicTest/package-summary.html)
+
 
 ## 2)Observer Design Pattern
 Observer is a behavioural design pattern that lets you define a subscription mechanism to notify multiple objects about any events that happen to the object they’re observing. The Observer Pattern is used for the PDF generation component of the Automated Judge System Application where the generation of the individual Student PDF and the collated Class Marks PDF are handled by Concrete Observer classes StudentReport and ClassReport respectively. 
